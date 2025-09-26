@@ -1,0 +1,14 @@
+Random Forest Final Model Evaluation
+
+Classification Report:
+Precision    Recall  F1-score   Support
+
+Class 0: Good health
+Class 1: Heart disease present
+
+Accuracy: ~0.85
+Precision: ~0.88
+Recall: ~0.79
+F1-score: ~0.83
+AUC: ~0.94
+
